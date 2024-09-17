@@ -13,3 +13,4 @@ In addition, to ease the installation and execution, a reduced dataset is availa
   - [rain_ice_old.tar.gz](https://github.com/UMR-CNRM/PHYEX/files/12783942/rain_ice_old.tar.gz)
   - [shallow.tar.gz](https://github.com/UMR-CNRM/PHYEX/files/12783945/shallow.tar.gz)
   - [turb.tar.gz](https://github.com/UMR-CNRM/PHYEX/files/12783952/turb.tar.gz)
+  - [lima_adjust.tar.gz](https://github.com/user-attachments/files/17030876/lima_adjust.tar.gz)
