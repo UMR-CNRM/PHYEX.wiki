@@ -1,7 +1,7 @@
 Logbook restricted to commits affecting the AROME operational configuration (reverse order with newest event first):
 
 * Code of [CY50T1](https://github.com/ACCORD-NWP/IAL/releases/tag/CY50T1) received in [PHYEX](https://github.com/UMR-CNRM/PHYEX/commit/741656f868f15c142f127cf8299cc54535e7a6f5)
-* Version [v0.8.0 (14 March 2025)](https://github.com/UMR-CNRM/PHYEX/commit/53fe0338b650cfe707f89f0545a730483d89bde8) used to build a [PR](https://github.com/ACCORD-NWP/IAL/pull/402)
+* Version [v0.8.0 (14 March 2025)](https://github.com/UMR-CNRM/PHYEX/commit/53fe0338b650cfe707f89f0545a730483d89bde8) used to build a [PR](https://github.com/ACCORD-NWP/IAL/pull/402) on IAL
 * The results obtained with the testprogs changed on NEC without understanding the reason, somewhere before [0baa1986](https://github.com/UMR-CNRM/PHYEX/commit/0baa1986c82156b537a02de9040af577a7f28e05)
 * [Integration of the PR from IAL with a change of IAL reference cycle (49t2) for PHYEX](https://github.com/UMR-CNRM/PHYEX/commit/37782d50fbbc484976a777fc9494b6f93b88c4ca)
 * [2 BF in mode_compute_updraft.F90 (22 January 2025)](https://github.com/UMR-CNRM/PHYEX/commit/cae70d57548f8906e449070fa04a2c1e26600143): **BREAKS REPRODUCIBILITY**
