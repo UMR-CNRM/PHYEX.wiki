@@ -1,6 +1,6 @@
 Logbook restricted to commits affecting the AROME operational configuration (reverse order with newest event first):
 
-* Code of CY50T1 merged [in the master branch}(https://github.com/UMR-CNRM/PHYEX/commit/ce3f7db1dca6be79ae8b06d697c487b7e9fbe318)
+* Code of CY50T1 merged [in the master branch](https://github.com/UMR-CNRM/PHYEX/commit/ce3f7db1dca6be79ae8b06d697c487b7e9fbe318)
 * Code of [CY50T1](https://github.com/ACCORD-NWP/IAL/releases/tag/CY50T1) received in [PHYEX](https://github.com/UMR-CNRM/PHYEX/commit/741656f868f15c142f127cf8299cc54535e7a6f5)
 * Version [v0.8.0 (14 March 2025)](https://github.com/UMR-CNRM/PHYEX/commit/53fe0338b650cfe707f89f0545a730483d89bde8) used to build a [PR](https://github.com/ACCORD-NWP/IAL/pull/402) on IAL
 * The results obtained with the testprogs changed on NEC without understanding the reason, somewhere before [0baa1986](https://github.com/UMR-CNRM/PHYEX/commit/0baa1986c82156b537a02de9040af577a7f28e05)
