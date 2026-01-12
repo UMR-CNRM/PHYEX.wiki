@@ -1,6 +1,6 @@
 Logbook restricted to commits affecting the AROME operational configuration (reverse order with newest event first):
 
-* Correction in the computation of dynamic production of TKE changes results in all IAL, mesonh configurations and testprogs/turb (commit 5940866d)
+* Correction in dynamic production of TKE changes results in all IAL, mesonh configurations and testprogs/turb (commit [5940866d](https://github.com/UMR-CNRM/PHYEX/commit/5940866d7b3846f07e695f9be7d5f8a822c701ef))
 * Code of CY50T1 merged [in the master branch](https://github.com/UMR-CNRM/PHYEX/commit/ce3f7db1dca6be79ae8b06d697c487b7e9fbe318)
 * Code of [CY50T1](https://github.com/ACCORD-NWP/IAL/releases/tag/CY50T1) received in [PHYEX](https://github.com/UMR-CNRM/PHYEX/commit/741656f868f15c142f127cf8299cc54535e7a6f5)
 * Version [v0.8.0 (14 March 2025)](https://github.com/UMR-CNRM/PHYEX/commit/53fe0338b650cfe707f89f0545a730483d89bde8) used to build a [PR](https://github.com/ACCORD-NWP/IAL/pull/402) on IAL
