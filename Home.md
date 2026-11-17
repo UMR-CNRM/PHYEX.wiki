@@ -5,6 +5,7 @@ In addition to this documentation, this wiki contains the different presentation
   - Code adaptation: [20220624_adapatation_code_PHYEX_v2.pdf](https://github.com/UMR-CNRM/PHYEX/files/10054643/20220624_adapatation_code_PHYEX_v2.pdf)
   - Package organization and contributions: [20221024_organisation.pdf](https://github.com/UMR-CNRM/PHYEX/files/10054652/20221024_organisation.pdf)
   - PHYEX development status December 2022 [20221207_deode.pdf](https://github.com/UMR-CNRM/PHYEX/files/10205696/20221207_deode.pdf)
+  - Contribution workflow for IAL users in 2026 [2026_contribution_workflow.pdf](https://github.com/user-attachments/files/34961256/2026_contribution_workflow.pdf)
 
 The generation of the datasets for the test programs is described in the PHYEX documentation.
 In addition, to ease the installation and execution, a reduced dataset is available here:
