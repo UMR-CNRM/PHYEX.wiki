@@ -1,5 +1,6 @@
 Logbook restricted to commits affecting the AROME operational configuration (reverse order with newest event first):
 
+* commit [f1db542e](https://github.com/UMR-CNRM/PHYEX/commit/f1db542e0084eecf6351e8a71fbc28e20e519b7d) (December 2026) replaces 'division by metrics' by 'multiplication by inverse metrics' in the turbulence scheme
 * [Inclusion of ```IF(LSNOW_T)``` block](https://github.com/UMR-CNRM/PHYEX/commit/ce58e6cc727b96482e94d06c2ef9e502dcf4ff49#diff-4211e18aed42d2f02ad2fee5dc259011db4c32d6b840eada150a55749c87f05bR772-R775) induces a change in result with ifort (even with ```LSNOW_T=.FALSE.```)
 * Correction in dynamic production of TKE changes results in all IAL, mesonh configurations and testprogs/turb (commit [5940866d](https://github.com/UMR-CNRM/PHYEX/commit/5940866d7b3846f07e695f9be7d5f8a822c701ef))
 * Code of CY50T1 merged [in the master branch](https://github.com/UMR-CNRM/PHYEX/commit/ce3f7db1dca6be79ae8b06d697c487b7e9fbe318)
